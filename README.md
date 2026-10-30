@@ -1,62 +1,49 @@
 # Johnson Adeola Aladetohun
 
-**WordPress & PHP Developer | Web Hosting & Technical Support**
+**WordPress & PHP Developer · Web Hosting / cPanel Support · Technical Customer Support**
 
-Barcelona, Spain | Open to remote, hybrid and on-site opportunities
+Based in **Roda de Ter, Barcelona province, Spain** · Interested in English-speaking remote roles and eligible Barcelona-area opportunities
 
-## About me
+**[LinkedIn](https://www.linkedin.com/in/johnson-aladetohun-4a1b26437/)** · **[Technical portfolio](https://github.com/johnson-aladetohun/web-project-case-studies)** · **[Email](mailto:johnson@iworksgt.com)**
 
-I am a web developer and technical support professional with more than five years of hands-on web development experience and over three years of remote website and hosting support experience.
+## Professional summary
 
-I build, maintain and troubleshoot business websites and web applications. My work covers WordPress, WooCommerce, PHP, MySQL, responsive front-end development, website migrations, cPanel/WHM administration, DNS, SSL, business email, backups and production support.
+Web development and technical-support professional with more than five years of experience building and maintaining business websites and more than three years supporting remote website and hosting operations.
+
+Experience includes WordPress, PHP/MySQL, HTML/CSS, JavaScript, WooCommerce, responsive frontends, migrations, cPanel/WHM administration, DNS, SSL, business email, troubleshooting, backup/restore and client-facing support.
+
+## See technical work
+
+| Focus | Evidence |
+| --- | --- |
+| **WordPress/PHP development** | [Original Site Operations Snapshot sample](https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/examples/site-operations-snapshot) — source code, security decisions and installation instructions |
+| **Hosting / cPanel troubleshooting** | [WordPress & Hosting Support Playbook](https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/wordpress-hosting-support-playbook) |
+| **Customer service and incident triage** | [Fictional technical support incident walkthrough](https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/examples/support-incident-simulation) |
+| **Real-world web project contexts** | [Selected case studies](https://github.com/johnson-aladetohun/web-project-case-studies) |
+
+**Project case studies** document features and workflows, not source-code ownership. Original code exercises are explicitly labeled. No private client code or data are included.
+
+## Selected project case studies
+
+- **HOG Healthcare** — healthcare site and learner portal context, assessments, learner administration and certificates
+- **Triply Travels** — PHP/SQLite travel-services application context with customer, agent and admin workflows
+- **Listora** — marketplace and account-role architecture case study
+- **Kobiza** — multi-tenant commerce, POS, inventory, invoicing and business operations case study
+- **Rudder Sports Management** — PHP website, content administration, media and contact workflows
+
+[Browse all 18 case studies](https://github.com/johnson-aladetohun/web-project-case-studies)
 
 ## Core skills
 
-- **WordPress:** themes, plugins, forms, WooCommerce, maintenance and troubleshooting
-- **Web development:** PHP, MySQL, HTML5, CSS3 and JavaScript
-- **Hosting and infrastructure:** cPanel, WHM, domains, DNS, SSL and business email
-- **Website operations:** migrations, backups, restores, updates and incident resolution
-- **Additional tools:** REST APIs, payment integrations, Git and CMS administration
+- **Development:** WordPress, WooCommerce, PHP, MySQL, HTML5, CSS3, JavaScript, REST API integrations
+- **Hosting:** cPanel, WHM, hosting migrations, DNS, SSL, business email, backups
+- **Operations:** website maintenance, incident diagnosis, change testing, documentation and customer updates
+- **Communication:** fluent English; basic Spanish (improving)
 
-## Portfolio
+## Current interests
 
-- **18 Web Project Case Studies:** https://github.com/johnson-aladetohun/web-project-case-studies
-- **WordPress & Hosting Support Playbook:** https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/wordpress-hosting-support-playbook
-
-## Selected project experience
-
-### HOG Healthcare
-
-Healthcare website and learning portal with PHP-based learner dashboards, administrative tools and certificate workflows.
-
-### Triply Travels Platform
-
-Travel-services platform built with PHP and SQLite, with customer, agent and administrator roles, messaging and CMS tools.
-
-### Listora
-
-Property marketplace and property-management application with role-based workspaces, verification, moderation and structured listing workflows.
-
-### Kobiza
-
-Multi-tenant commerce and business-management SaaS covering POS, inventory, invoicing, payments, CRM and operational reporting.
-
-### Rudder Sports Management
-
-Sports-management website with PHP-powered administration, content management, media/gallery tools, blog and contact workflows.
-
-## What I can help with
-
-- Building and maintaining WordPress and PHP websites
-- Diagnosing website, database, DNS, SSL and email problems
-- Migrating websites and hosting accounts with minimal disruption
-- Managing cPanel/WHM environments, backups and restores
-- Supporting business users and resolving technical issues clearly
-
-## Current focus
-
-I am immediately available for WordPress development, PHP web development, website maintenance, web hosting support and technical support roles in Barcelona or across Spain and EU time zones.
+Remote WordPress/PHP development, website maintenance, hosting and technical support, technical customer support, and eligible on-site roles in Barcelona or Osona. All potential engagements depend on applicable legal work/contract authorization.
 
 ## Contact
 
-- Email: [johnson@iworksgt.com](mailto:johnson@iworksgt.com)
+**[johnson@iworksgt.com](mailto:johnson@iworksgt.com)** · [LinkedIn](https://www.linkedin.com/in/johnson-aladetohun-4a1b26437/)
