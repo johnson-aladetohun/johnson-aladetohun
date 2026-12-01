@@ -33,6 +33,10 @@ Experience includes WordPress, PHP/MySQL, HTML/CSS, JavaScript, WooCommerce, res
 
 [Browse all 18 case studies](https://github.com/johnson-aladetohun/web-project-case-studies)
 
+## Upstream technical references
+
+[Upstream engineering project references](https://github.com/johnson-aladetohun/web-project-case-studies/blob/main/upstream-project-references.md) — ten public projects published by `oprahayo`, covering full-stack commerce, learning platforms, payments, mobile apps and civic technology. These are separately attributed study references, not claims of personal authorship or contribution. See the original repositories for source and history.
+
 ## Core skills
 
 - **Development:** WordPress, WooCommerce, PHP, MySQL, HTML5, CSS3, JavaScript, REST API integrations
