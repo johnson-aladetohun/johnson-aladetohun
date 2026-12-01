@@ -12,9 +12,12 @@ Web development and technical-support professional with more than five years of 
 
 Experience includes WordPress, PHP/MySQL, HTML/CSS, JavaScript, WooCommerce, responsive frontends, migrations, cPanel/WHM administration, DNS, SSL, business email, troubleshooting, backup/restore and client-facing support.
 
-## Featured runnable project
+## Featured runnable projects
 
 [Support Queue — incident triage demo](https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/examples/support-queue) — AI-assisted portfolio exercise with browser interface, deadline-based prioritisation, source code and eight automated business-rule checks. Not a client deployment.
+
+
+[Invoice Ledger — payment reconciliation demo](https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/examples/invoice-ledger) — runnable JavaScript application with exact money arithmetic, partial payments, duplicate-payment protection, browser persistence, JSON export and 14 automated rule checks. AI-assisted portfolio exercise.
 
 ## See technical work
 
