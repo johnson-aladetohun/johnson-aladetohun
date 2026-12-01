@@ -12,6 +12,10 @@ Web development and technical-support professional with more than five years of 
 
 Experience includes WordPress, PHP/MySQL, HTML/CSS, JavaScript, WooCommerce, responsive frontends, migrations, cPanel/WHM administration, DNS, SSL, business email, troubleshooting, backup/restore and client-facing support.
 
+## Featured runnable project
+
+[Support Queue — incident triage demo](https://github.com/johnson-aladetohun/web-project-case-studies/tree/main/examples/support-queue) — AI-assisted portfolio exercise with browser interface, deadline-based prioritisation, source code and eight automated business-rule checks. Not a client deployment.
+
 ## See technical work
 
 | Focus | Evidence |
